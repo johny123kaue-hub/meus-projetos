@@ -1,0 +1,6 @@
+nome = input('Digite seu nome completo ')
+print('Analisando seu nome...')
+print('Seu nome com letras maiúsculas: {}'.format(nome.upper()))
+print('Seu nome com letras minusculas: {}'.format(nome.lower()))
+print('Seu nome completo tem {} letras'.format(len(nome) - nome.count(' ')))
+print('Seu primeito nome tem {} letras'.format(nome.find(' ')))

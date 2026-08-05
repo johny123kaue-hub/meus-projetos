@@ -1,0 +1,5 @@
+nome = input('ola, bem vindo, qual seu nome ')
+print('prazer em te conhecer',nome)
+idade = input('qual a sua idade ')
+peso = input('qual o seu peso ')
+print('então seu nome é', nome, 'a sua idade é', idade, 'e o seu peso é', peso)
